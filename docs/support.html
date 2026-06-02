@@ -1,0 +1,249 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Support — Medmoire</title>
+  <style>
+    :root {
+      --accent: #4f8ef7;
+      --bg: #f9f9f9;
+      --card: #ffffff;
+      --text: #1a1a1a;
+      --muted: #6b7280;
+      --border: #e5e7eb;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.7;
+      padding: 40px 20px 80px;
+    }
+    .container { max-width: 760px; margin: 0 auto; }
+    header { text-align: center; margin-bottom: 40px; }
+    header h1 { font-size: 2rem; font-weight: 700; color: var(--accent); margin-bottom: 8px; }
+    header p { color: var(--muted); font-size: 0.9rem; }
+    nav.langs {
+      text-align: center;
+      margin-bottom: 40px;
+      font-size: 0.9rem;
+    }
+    nav.langs a { margin: 0 8px; text-decoration: none; }
+    .lang-section { margin-bottom: 72px; scroll-margin-top: 24px; }
+    .lang-section h2 {
+      font-size: 1.4rem;
+      font-weight: 700;
+      margin-bottom: 28px;
+      padding-bottom: 10px;
+      border-bottom: 2px solid var(--accent);
+      color: var(--accent);
+    }
+    .card {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 24px 28px;
+      margin-bottom: 16px;
+      box-shadow: 0 1px 4px rgba(0,0,0,0.05);
+    }
+    .card h3 {
+      font-size: 1rem;
+      font-weight: 600;
+      margin-bottom: 10px;
+      display: flex;
+      align-items: center;
+      gap: 10px;
+    }
+    .card p, .card li { font-size: 0.925rem; color: #374151; }
+    .card ul { padding-left: 20px; }
+    .card li { margin-bottom: 6px; }
+    .highlight {
+      background: #eff6ff;
+      border-left: 4px solid var(--accent);
+      border-radius: 8px;
+      padding: 14px 18px;
+      margin-bottom: 16px;
+      font-size: 0.925rem;
+      color: #1e40af;
+      font-weight: 500;
+    }
+    .contact-btn {
+      display: inline-block;
+      background: var(--accent);
+      color: #fff;
+      text-decoration: none;
+      font-weight: 600;
+      font-size: 0.95rem;
+      padding: 12px 22px;
+      border-radius: 10px;
+      margin-top: 4px;
+    }
+    a { color: var(--accent); }
+    footer {
+      text-align: center;
+      margin-top: 48px;
+      font-size: 0.8rem;
+      color: var(--muted);
+    }
+  </style>
+</head>
+<body>
+<div class="container">
+
+  <header>
+    <h1>Medmoire</h1>
+    <p>Support</p>
+  </header>
+
+  <nav class="langs">
+    <a href="#en">🇬🇧 English</a>
+    <a href="#fr">🇫🇷 Français</a>
+    <a href="#de">🇩🇪 Deutsch</a>
+    <a href="#es">🇪🇸 Español</a>
+  </nav>
+
+  <!-- ───────────────────────── English ───────────────────────── -->
+  <section class="lang-section" id="en">
+    <h2>🇬🇧 Support</h2>
+
+    <div class="highlight">
+      Need help with Medmoire? We're happy to assist. The fastest way to reach us is by email — we read every message.
+    </div>
+
+    <div class="card">
+      <h3>Contact us</h3>
+      <p>For questions, bug reports, feature requests, or any help with the app, email us at:</p>
+      <p style="margin:12px 0">
+        <a class="contact-btn" href="mailto:contact.medmoire@gmail.com?subject=Medmoire%20Support">Email Support</a>
+      </p>
+      <p>We typically reply within 2–3 business days.</p>
+    </div>
+
+    <div class="card">
+      <h3>Frequently asked questions</h3>
+      <ul>
+        <li><strong>Is my data private?</strong> Yes. Medmoire is 100% offline. Your medical data stays on your device and is never sent to any server. If you enable iCloud, it syncs through your own Apple account only.</li>
+        <li><strong>How do I back up my data?</strong> Enable iCloud in your device settings. Your data syncs securely through your personal Apple account.</li>
+        <li><strong>How do I delete all my data?</strong> Uninstall the app. If iCloud was enabled, also remove Medmoire data via Settings → [your name] → iCloud → Manage Storage → Medmoire.</li>
+        <li><strong>Do the AI features send my data anywhere?</strong> No. All AI features run entirely on your device using Apple Intelligence. Nothing is sent to a remote model.</li>
+        <li><strong>Which devices are supported?</strong> iPhone, iPad, and Mac.</li>
+      </ul>
+    </div>
+
+    <div class="card">
+      <h3>Privacy</h3>
+      <p>Read our full <a href="privacy-policy.en.html">Privacy Policy</a>.</p>
+    </div>
+  </section>
+
+  <!-- ───────────────────────── Français ───────────────────────── -->
+  <section class="lang-section" id="fr">
+    <h2>🇫🇷 Assistance</h2>
+
+    <div class="highlight">
+      Besoin d'aide avec Medmoire ? Nous sommes là pour vous aider. Le moyen le plus rapide de nous contacter est l'e-mail — nous lisons chaque message.
+    </div>
+
+    <div class="card">
+      <h3>Nous contacter</h3>
+      <p>Pour toute question, signalement de bug, suggestion de fonctionnalité ou aide concernant l'application, écrivez-nous à :</p>
+      <p style="margin:12px 0">
+        <a class="contact-btn" href="mailto:contact.medmoire@gmail.com?subject=Assistance%20Medmoire">Contacter le support</a>
+      </p>
+      <p>Nous répondons généralement sous 2 à 3 jours ouvrés.</p>
+    </div>
+
+    <div class="card">
+      <h3>Questions fréquentes</h3>
+      <ul>
+        <li><strong>Mes données sont-elles privées ?</strong> Oui. Medmoire fonctionne 100 % hors ligne. Vos données médicales restent sur votre appareil et ne sont jamais envoyées à un serveur. Si vous activez iCloud, la synchronisation se fait uniquement via votre propre compte Apple.</li>
+        <li><strong>Comment sauvegarder mes données ?</strong> Activez iCloud dans les réglages de votre appareil. Vos données se synchronisent de manière sécurisée via votre compte Apple personnel.</li>
+        <li><strong>Comment supprimer toutes mes données ?</strong> Désinstallez l'application. Si iCloud était activé, supprimez aussi les données Medmoire via Réglages → [votre nom] → iCloud → Gérer le stockage → Medmoire.</li>
+        <li><strong>Les fonctions d'IA envoient-elles mes données ?</strong> Non. Toutes les fonctions d'IA s'exécutent entièrement sur votre appareil grâce à Apple Intelligence. Rien n'est envoyé à un modèle distant.</li>
+        <li><strong>Quels appareils sont pris en charge ?</strong> iPhone, iPad et Mac.</li>
+      </ul>
+    </div>
+
+    <div class="card">
+      <h3>Confidentialité</h3>
+      <p>Consultez notre <a href="privacy-policy.fr.html">Politique de confidentialité</a>.</p>
+    </div>
+  </section>
+
+  <!-- ───────────────────────── Deutsch ───────────────────────── -->
+  <section class="lang-section" id="de">
+    <h2>🇩🇪 Support</h2>
+
+    <div class="highlight">
+      Brauchen Sie Hilfe mit Medmoire? Wir helfen Ihnen gerne. Am schnellsten erreichen Sie uns per E-Mail — wir lesen jede Nachricht.
+    </div>
+
+    <div class="card">
+      <h3>Kontakt</h3>
+      <p>Bei Fragen, Fehlerberichten, Funktionswünschen oder jeglicher Hilfe zur App schreiben Sie uns an:</p>
+      <p style="margin:12px 0">
+        <a class="contact-btn" href="mailto:contact.medmoire@gmail.com?subject=Medmoire%20Support">Support kontaktieren</a>
+      </p>
+      <p>Wir antworten in der Regel innerhalb von 2–3 Werktagen.</p>
+    </div>
+
+    <div class="card">
+      <h3>Häufige Fragen</h3>
+      <ul>
+        <li><strong>Sind meine Daten privat?</strong> Ja. Medmoire ist zu 100 % offline. Ihre medizinischen Daten bleiben auf Ihrem Gerät und werden nie an einen Server gesendet. Wenn Sie iCloud aktivieren, erfolgt die Synchronisierung ausschließlich über Ihr eigenes Apple-Konto.</li>
+        <li><strong>Wie sichere ich meine Daten?</strong> Aktivieren Sie iCloud in den Geräteeinstellungen. Ihre Daten werden sicher über Ihr persönliches Apple-Konto synchronisiert.</li>
+        <li><strong>Wie lösche ich alle meine Daten?</strong> Deinstallieren Sie die App. War iCloud aktiviert, entfernen Sie die Medmoire-Daten zusätzlich über Einstellungen → [Ihr Name] → iCloud → Speicher verwalten → Medmoire.</li>
+        <li><strong>Senden die KI-Funktionen meine Daten irgendwohin?</strong> Nein. Alle KI-Funktionen laufen vollständig auf Ihrem Gerät mit Apple Intelligence. Nichts wird an ein entferntes Modell gesendet.</li>
+        <li><strong>Welche Geräte werden unterstützt?</strong> iPhone, iPad und Mac.</li>
+      </ul>
+    </div>
+
+    <div class="card">
+      <h3>Datenschutz</h3>
+      <p>Lesen Sie unsere <a href="privacy-policy.de.html">Datenschutzerklärung</a>.</p>
+    </div>
+  </section>
+
+  <!-- ───────────────────────── Español ───────────────────────── -->
+  <section class="lang-section" id="es">
+    <h2>🇪🇸 Soporte</h2>
+
+    <div class="highlight">
+      ¿Necesita ayuda con Medmoire? Estaremos encantados de ayudarle. La forma más rápida de contactarnos es por correo electrónico — leemos todos los mensajes.
+    </div>
+
+    <div class="card">
+      <h3>Contáctenos</h3>
+      <p>Para preguntas, informes de errores, sugerencias de funciones o cualquier ayuda con la aplicación, escríbanos a:</p>
+      <p style="margin:12px 0">
+        <a class="contact-btn" href="mailto:contact.medmoire@gmail.com?subject=Soporte%20Medmoire">Contactar con soporte</a>
+      </p>
+      <p>Normalmente respondemos en un plazo de 2 a 3 días hábiles.</p>
+    </div>
+
+    <div class="card">
+      <h3>Preguntas frecuentes</h3>
+      <ul>
+        <li><strong>¿Mis datos son privados?</strong> Sí. Medmoire funciona 100 % sin conexión. Sus datos médicos permanecen en su dispositivo y nunca se envían a ningún servidor. Si activa iCloud, la sincronización se realiza únicamente a través de su propia cuenta de Apple.</li>
+        <li><strong>¿Cómo hago una copia de seguridad de mis datos?</strong> Active iCloud en los ajustes de su dispositivo. Sus datos se sincronizan de forma segura mediante su cuenta personal de Apple.</li>
+        <li><strong>¿Cómo elimino todos mis datos?</strong> Desinstale la aplicación. Si iCloud estaba activado, elimine también los datos de Medmoire en Ajustes → [su nombre] → iCloud → Gestionar almacenamiento → Medmoire.</li>
+        <li><strong>¿Las funciones de IA envían mis datos a algún sitio?</strong> No. Todas las funciones de IA se ejecutan por completo en su dispositivo con Apple Intelligence. No se envía nada a ningún modelo remoto.</li>
+        <li><strong>¿Qué dispositivos son compatibles?</strong> iPhone, iPad y Mac.</li>
+      </ul>
+    </div>
+
+    <div class="card">
+      <h3>Privacidad</h3>
+      <p>Consulte nuestra <a href="privacy-policy.es.html">Política de privacidad</a>.</p>
+    </div>
+  </section>
+
+  <footer>
+    <p>© 2026 Medmoire · <a href="mailto:contact.medmoire@gmail.com">contact.medmoire@gmail.com</a></p>
+  </footer>
+
+</div>
+</body>
+</html>
